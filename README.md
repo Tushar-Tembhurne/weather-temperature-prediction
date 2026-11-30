@@ -3,7 +3,7 @@
 An interactive Machine Learning web application that forecasts temperature trends using an **XGBoost** regression model (`xgb_model.pkl`) and a fitted feature scaler (`scaler.pkl`), deployed on **Streamlit Community Cloud**.
 
 ## Live Demo & Repository
-* **Live App:** 
+* **Live App:** https://weather-temperature-prediction-eb5qbmcvxafgjcibspgkun.streamlit.app/
 * **GitHub Repository:** `https://github.com/Tushar-Tembhurne/weather-temperature-prediction`
 
 ## Key Features
